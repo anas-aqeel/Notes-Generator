@@ -1,0 +1,7 @@
+{
+  "name": "Notes Creator App",
+  "description": "An AI-powered app that turns PDFs, images, audio, or text into beautiful, easy-to-understand notes. It breaks down complex topics, provides context, examples, and practice questions, making learning feel like an exploration.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
